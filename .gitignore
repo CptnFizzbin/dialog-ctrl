@@ -1,0 +1,14 @@
+node_modules/
+.yarn/
+dist/
+*.tsbuildinfo
+coverage/
+.cache/
+.vite/
+*.log
+.env
+.env.local
+.idea/
+.vscode/
+.DS_Store
+.claude/
