@@ -21,7 +21,7 @@
     "lint": "FORCE_COLOR=1 npm-run-all -lsnc '*:lint'",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "tsc": "tsc --noEmit",
+    "tsc": "tsc6 --noEmit",
     "tsc:lint": "yarn tsc",
     "tsc:fix": "yarn tsc:lint",
     "eslint": "eslint src testUtils --cache --cache-location=node_modules/.tmp/.eslintcache",
