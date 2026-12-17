@@ -212,3 +212,7 @@ const result = ctrl.open()
 ctrl.close(true)
 await expect(result).resolves.toBe(true)
 ```
+
+## License
+
+[MIT](./LICENSE)
